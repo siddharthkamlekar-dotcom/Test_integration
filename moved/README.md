@@ -1,0 +1,27 @@
+# IntelliQ Generated Tests
+
+## Prerequisites
+
+- Java 17+
+- Maven 3.6.3+ (maven-compiler-plugin 3.16.0's own floor, pinned above)
+
+## Project Structure
+
+```
+src/
+  test/
+    java/          # Generated test scripts
+    resources/
+      config.properties  # Application URL; credentials are placeholders; app.ignore.https.errors=true (testing only) opens a site whose certificate the browser does not trust.
+pom.xml            # Maven configuration
+testng.xml         # TestNG suite definition
+```
+
+## Running Tests
+
+Fill `app.username` locally and set `APP_PASSWORD` in the environment before running. Credentials are not included in this project.
+
+```bash
+export APP_PASSWORD='...'
+mvn test
+```
