@@ -6,6 +6,7 @@ import org.openqa.selenium.WebElement;
 import org.openqa.selenium.support.ui.ExpectedConditions;
 import org.openqa.selenium.support.ui.WebDriverWait;
 
+
 public class LoginPage {
     private static final By USERNAME = By.cssSelector("[data-test=\"username\"]");
     private static final By PASSWORD = By.cssSelector("[data-test=\"password\"]");
@@ -45,5 +46,7 @@ public class LoginPage {
     public boolean isSwagLabsShown() {
         WebElement root = wait.until(ExpectedConditions.visibilityOfElementLocated(SWAG_LABS));
         return root.isDisplayed();
+    }
+        public void qaCheck() {
     }
 }
